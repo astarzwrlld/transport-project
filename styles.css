@@ -180,7 +180,7 @@ ul {
     background-color: var(--color-secondary); /* 🎨 Placeholder color if no image */
 }
 
-.banner-1 {
+.banner-img {
     width: 100%;
     height: 400px;
     object-fit: cover;
