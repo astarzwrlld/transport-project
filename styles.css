@@ -689,3 +689,56 @@ ul {
         display: none;
     }
 }
+
+/* ================================
+   MOBILE-FRIENDLY SERVICES
+================================ */
+
+/* TABLETS */
+@media (max-width: 768px) {
+
+    .services-list {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+        padding: 10px;
+    }
+
+    .service-item {
+        padding: 15px 10px;
+        border: none;
+    }
+
+    .services-list .service-item::after {
+        display: none;
+    }
+}
+
+/* MOBILE PHONES */
+@media (max-width: 480px) {
+
+    .services-list {
+        grid-template-columns: 1fr;
+        gap: 10px;
+        padding: 0;
+    }
+
+    .service-item {
+        width: 100%;
+        padding: 15px 10px;
+        text-align: center;
+        border: none;
+    }
+
+    .service-item h3 {
+        font-size: 1.1rem;
+    }
+
+    .service-item p {
+        font-size: 0.9rem;
+    }
+
+    .services-list .service-item::after {
+        display: none;
+    }
+}
