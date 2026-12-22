@@ -664,3 +664,28 @@ ul {
         padding: 30px 20px;
     }
 }
+
+/* SERVICE DIVIDERS */
+
+.services-list .service-item {
+    border: none;
+    position: relative;
+}
+
+/* Add a line after every item except the last */
+.services-list .service-item:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    right: -8px;
+    top: 15%;
+    height: 70%;
+    width: 2px;
+    background-color: var(--color-accent);
+}
+
+/* Remove vertical dividers on mobile */
+@media (max-width: 768px) {
+    .services-list .service-item::after {
+        display: none;
+    }
+}
