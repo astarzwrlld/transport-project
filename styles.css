@@ -269,12 +269,10 @@ ul {
    SERVICES SECTION
    🎨 Change section background & card styles
 ================================ */
-.services-list {
-    display: grid;
-    grid-template-columns: repeat(5, minmax(0, 1fr));
-    gap: 15px;
-    max-width: 1400px;
-    margin: 0 auto;
+.service-item {
+    text-align: center;
+    padding: 1rem 10px;
+    border-left: none;
 }
 
 .service-item {
