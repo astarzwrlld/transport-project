@@ -269,6 +269,7 @@ ul {
     text-align: center;
     padding: 1rem 2rem;
     border-left: 2px solid var(--color-accent);
+    border-right: 2px solid var(--color-accent);
 }
 
 .service-item h3 {
