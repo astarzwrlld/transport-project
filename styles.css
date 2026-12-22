@@ -267,7 +267,8 @@ ul {
 
 .service-item {
     text-align: center;
-    padding: 1rem 2rem
+    padding: 1rem 10px;
+    border-left: none;
 }
 
 .service-item h3 {
