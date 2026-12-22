@@ -271,6 +271,11 @@ ul {
     border-left: none;
 }
 
+/* Add lines between services only */
+.service-item + .service-item {
+    border-left: 2px solid var(--color-accent);
+}
+
 .service-item h3 {
     font-family: var(--font-heading);
     font-size: 1.1rem;
