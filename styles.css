@@ -163,6 +163,19 @@ ul {
     color: var(--color-dark); /* 🎨 Change heading color */
 }
 
+.script-text {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-weight: 400;
+    font-size: 1.3rem;
+    color: var(--color-primary);
+    display: block;
+    max-width: 900px;
+    margin: 0 auto 20px;
+    text-align: center;
+    line-height: 1.6;
+}
+
 /* Hero Banner Image */
 .hero-image-banner {
     width: 100%;
