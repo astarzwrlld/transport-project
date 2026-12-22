@@ -148,7 +148,6 @@ ul {
 ================================ */
 .hero-story {
     text-align: center;
-    padding: 60px 40px 0;
     background-color: var(--color-light); /* 🎨 Change hero bg */
 }
 
@@ -160,9 +159,13 @@ ul {
     font-family: var(--font-script);
     font-style: italic;
     font-size: 1.3rem;
-    color: var(--color-primary); /* 🎨 Change script color */
+    color: var(--color-primary);
     display: block;
-    margin-bottom: 5px;
+
+    max-width: 900px;
+    margin: 0 auto 20px;
+    text-align: center;
+    line-height: 1.6;
 }
 
 .hero-label h1 {
@@ -184,7 +187,7 @@ ul {
     width: 100%;
     height: 400px;
     object-fit: cover;
-    object-position: center 100%;
+    object-position: center 43%;
 
 }
 
@@ -221,6 +224,7 @@ ul {
     width: 100%;
     height: 350px;
     object-fit: cover;
+    object-position: center 70%;
     border-radius: var(--border-radius);
     /* 🖼️ Replace src in HTML with your own photos */
 }
@@ -266,11 +270,11 @@ ul {
    🎨 Change section background & card styles
 ================================ */
 .services-list {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 1rem 3rem;
-    padding: 1rem 2rem;
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 15px;
+    max-width: 1400px;
+    margin: 0 auto;
 }
 
 .service-item {
@@ -609,5 +613,61 @@ ul {
 
     .reviews-header h2 {
         font-size: 2rem;
+    }
+}
+.museum-img {
+    object-position: center 30%;
+}
+
+/* ================================
+   REDUCE SPACING BETWEEN SECTIONS
+================================ */
+
+/* ABOUT SECTION */
+.about-section {
+    padding: 35px 60px;
+}
+
+/* SPACE BETWEEN ABOUT CONTENT */
+.about-grid {
+    margin-bottom: 30px;
+}
+
+/* REMOVE EXTRA SPACE AFTER LAST ABOUT ROW */
+.about-grid:last-child {
+    margin-bottom: 0;
+}
+
+/* SERVICES AND EXCURSIONS */
+.services {
+    padding: 35px 60px;
+}
+
+/* SERVICES HEADINGS */
+.services h2 {
+    margin-bottom: 25px;
+}
+
+/* REVIEWS SECTION */
+.reviews-section {
+    padding: 40px 60px;
+}
+
+/* REVIEWS HEADING */
+.reviews-header {
+    margin-bottom: 30px;
+}
+
+/* REVIEW FORM */
+.review-form-container {
+    margin-top: 30px;
+}
+
+/* MOBILE SPACING */
+@media (max-width: 768px) {
+    .about-section,
+    .services,
+    .reviews-section {
+        padding: 30px 20px;
     }
 }
